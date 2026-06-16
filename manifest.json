@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Refresher",
+  "version": "1.0.0",
+  "description": "Click the toolbar button on a tab to auto-refresh it on a schedule. A draggable overlay lets you change the interval.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Start / stop auto-refresh on this tab"
+  }
+}

@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+*.zip
+
+# personal launcher, not part of the extension
+shclaude
